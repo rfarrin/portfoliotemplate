@@ -1,12 +1,10 @@
 import BlogSection from "@/components/Blog";
 import CallToAction from "@/components/CallToAction";
-import Clients from "@/components/Home/Clients";
+
 import Features from "@/components/Home/Features";
 import FeaturesList from "@/components/Home/FeaturesList";
 import Hero from "@/components/Home/Hero";
-//import Reviews from "@/components/Home/Reviews";
-import Newsletter from "@/components/Newsletter";
-// import Pricing from "@/components/Pricing";
+
 import Support from "@/components/Support";
 import { Metadata } from "next";
 import { integrations } from "../../../integrations.config";
